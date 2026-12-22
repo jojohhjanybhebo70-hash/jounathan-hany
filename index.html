@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jounathan Hany Aziz — Video Editor &amp; Colorist</title>
+  <meta
+    name="description"
+    content="Playful, interactive video editing portfolio of Jounathan Hany Aziz (جوناثن هاني). TV series post-production experience at Marvellous Studio, brand advertisements, documentaries, and Google Flow AI storytelling."
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- ================= TOP STUDIO BAR ================= -->
+  <header class="topbar" id="top">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand" aria-label="Jounathan Hany Aziz home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text" id="brand-name">JH // EDIT</span>
+      </a>
+
+      <nav class="topbar-links" aria-label="Primary sections">
+        <a href="#about">Story</a>
+        <a href="#advertisement">Ads</a>
+        <a href="#documentary">Documentary</a>
+        <a href="#ai-work">AI Work</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <span class="status-pill" id="availability-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>Available</span>
+        </span>
+        <button
+          type="button"
+          class="icon-btn"
+          id="sfx-toggle"
+          aria-pressed="false"
+          title="Toggle subtle UI click sound effects"
+        >
+          <span id="sfx-label">SFX Off</span>
+        </button>
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle dark or light studio theme"
+          title="Toggle theme"
+        >
+          <span id="theme-label">Light</span>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm">Hire / Collab</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO PROGRAM MONITOR ================= -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="mono-badge">24 FPS</span>
+            <span class="mono-badge">TV &amp; ADS PIPELINE</span>
+            <span id="hero-role">Video Editor · Colorist · Post-Production &amp; AI Visual Storyteller</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I’m <span class="gradient-name" id="hero-name">Jounathan Hany Aziz</span>.
+            I turn raw footage into playful, unforgettable cuts.
+          </h1>
+
+          <p class="hero-subtitle" id="hero-tagline">
+            TV series post-production discipline meets playful brand ads, documentaries, and Google Flow AI storytelling.
+          </p>
+
+          <div class="tool-chip-row" aria-label="Editing tools">
+            <span class="tool-chip chip-ad">Premiere Pro · Primary</span>
+            <span class="tool-chip chip-color">DaVinci Resolve · Color &amp; Ingest</span>
+            <span class="tool-chip chip-doc">After Effects · Basics</span>
+            <span class="tool-chip chip-ai">Google Flow &amp; AI Lab</span>
+          </div>
+
+          <div class="hero-cta">
+            <a href="#advertisement" class="btn btn-primary">Explore Latest Ads</a>
+            <button type="button" class="btn btn-secondary" id="watch-showreel-btn">
+              <span class="play-tri" aria-hidden="true">▶</span>
+              Watch Featured Cut
+            </button>
+          </div>
+
+          <p class="hero-hint">
+            Tip: Scrub the monitor or use the floating timeline bar below to jump between tracks like a real edit suite.
+          </p>
+        </div>
+
+        <div class="monitor-shell" aria-label="Interactive showreel program monitor">
+          <div class="monitor-header">
+            <div class="monitor-dots">
+              <span class="rec-dot" aria-hidden="true"></span>
+              <span class="mono-sm">PROGRAM MONITOR · REC</span>
+            </div>
+            <span class="timecode" id="hero-timecode">00:00:00:00</span>
+          </div>
+
+          <div class="monitor-screen">
+            <canvas id="hero-canvas" width="960" height="540" aria-label="Animated edit reel preview"></canvas>
+            <div class="monitor-overlay">
+              <span class="chapter-pill" id="chapter-badge">TRACK 01 · ADS</span>
+              <button type="button" class="monitor-play-btn" id="hero-play-btn" aria-pressed="true">
+                Pause
+              </button>
+            </div>
+          </div>
+
+          <div class="monitor-controls" role="tablist" aria-label="Reel preview chapters">
+            <button type="button" class="chapter-btn is-active" data-chapter="0" role="tab" aria-selected="true">
+              <span class="ch-dot dot-ad"></span> 01 ADS
+            </button>
+            <button type="button" class="chapter-btn" data-chapter="1" role="tab" aria-selected="false">
+              <span class="ch-dot dot-doc"></span> 02 DOCS
+            </button>
+            <button type="button" class="chapter-btn" data-chapter="2" role="tab" aria-selected="false">
+              <span class="ch-dot dot-ai"></span> 03 AI FLOW
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT & STUDIO JOURNEY ================= -->
+    <section class="track-section about-section" id="about" data-track="about">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="track-kicker kicker-neutral">STORY · CREDITS</span>
+            <h2 class="section-title" id="about-headline">
+              From TV Series Post-Production to Brand Ads &amp; AI Storytelling
+            </h2>
+          </div>
+          <span class="count-pill">21 · Egypt · Tourism &amp; Hotel Mgmt</span>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-bio" id="about-bio"></div>
+
+          <aside class="credit-card" aria-label="On-screen TV series credit">
+            <span class="mono-badge credit-tag">ON-SCREEN CREDIT</span>
+            <h3 class="credit-title" dir="rtl" id="credit-title">ما تراه ليس كما يبدو</h3>
+            <p class="credit-sub" id="credit-subtitle">TV Series · Marvellous Studio (June 2025)</p>
+            <div class="credit-divider"></div>
+            <div class="credit-row">
+              <span class="meta-label">Credited As</span>
+              <strong class="credit-ar-name" dir="rtl" id="credit-name">جوناثن هاني</strong>
+            </div>
+            <p class="credit-role" id="credit-role">
+              Post-Production · Sync, Proxy, First Edit, Conform, XML/OMF
+            </p>
+          </aside>
+        </div>
+
+        <div class="milestones-grid" id="about-milestones"></div>
+
+        <div class="pipeline-wrap">
+          <span class="pipeline-label">POST-PRODUCTION PIPELINE</span>
+          <div class="pipeline-badges" id="pipeline-badges"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TRACK 01: ADVERTISEMENT ================= -->
+    <section class="track-section" id="advertisement" data-track="advertisement">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="track-kicker kicker-ad">V1 · TRACK 01</span>
+            <h2 class="section-title">Advertisement</h2>
+            <p class="section-desc">
+              My main latest brand campaigns paired with trendy vertical social reels — edited and color-graded end-to-end.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter advertisements">
+            <button type="button" class="filter-btn is-active" data-ad-filter="all">All Ads (6)</button>
+            <button type="button" class="filter-btn" data-ad-filter="main">Main / Latest (3)</button>
+            <button type="button" class="filter-btn" data-ad-filter="reel">Trendy Reels (3)</button>
+          </div>
+        </div>
+
+        <div class="cards-grid grid-3" id="advertisement-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= TRACK 02: DOCUMENTARY & CINEMA ================= -->
+    <section class="track-section" id="documentary" data-track="documentary">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="track-kicker kicker-doc">V2 · TRACK 02</span>
+            <h2 class="section-title">Documentary &amp; Cinema</h2>
+            <p class="section-desc">
+              A credited historical documentary, a solo Vox-style Google Flow explainer, and the cinematography reel where my editing journey started.
+            </p>
+          </div>
+          <span class="count-pill" id="doc-count">3 Cuts</span>
+        </div>
+
+        <div class="cards-grid grid-3" id="documentary-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= TRACK 03: WORK WITH AI ================= -->
+    <section class="track-section" id="ai-work" data-track="ai">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="track-kicker kicker-ai">V3 · TRACK 03</span>
+            <h2 class="section-title">Work with AI</h2>
+            <p class="section-desc">
+              Consistent reference-driven sequences directed in <strong>Google Flow</strong> plus a <strong>100% AI-edited</strong> benchmark experiment.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter AI work">
+            <button type="button" class="filter-btn ai-filter-btn is-active" data-ai-filter="all">All AI (5)</button>
+            <button type="button" class="filter-btn ai-filter-btn" data-ai-filter="flow">Google Flow (4)</button>
+            <button type="button" class="filter-btn ai-filter-btn" data-ai-filter="full-ai">100% AI Edited (1)</button>
+          </div>
+        </div>
+
+        <div class="cards-grid grid-3" id="ai-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= TOOLKIT & INTERACTIVE BRIEF BUILDER ================= -->
+    <section class="track-section contact-section" id="contact" data-track="contact">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="track-kicker kicker-neutral">EXPORT · WRAP</span>
+            <h2 class="section-title">Toolkit &amp; Start a Cut</h2>
+            <p class="section-desc">
+              Built for agencies, brands, and fellow freelancers who want TV-tested post discipline and edits with personality.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-layout">
+          <div class="toolkit-col">
+            <div class="tools-grid" id="tools-grid"></div>
+            <div class="social-row" id="social-row"></div>
+          </div>
+
+          <div class="brief-card">
+            <div class="brief-head">
+              <h3>Interactive Brief Builder</h3>
+              <span class="mono-badge">AUTO-DRAFT</span>
+            </div>
+
+            <div class="brief-group">
+              <span class="brief-label">Who are you?</span>
+              <div class="pill-group" data-brief-field="audience">
+                <button type="button" class="pill-opt is-active" data-value="Company / Agency">Company / Agency</button>
+                <button type="button" class="pill-opt" data-value="Freelancer / Creator">Freelancer / Creator</button>
+              </div>
+            </div>
+
+            <div class="brief-group">
+              <span class="brief-label">What are we cutting?</span>
+              <div class="pill-group" data-brief-field="track">
+                <button type="button" class="pill-opt is-active" data-value="Advertisement">Advertisement</button>
+                <button type="button" class="pill-opt" data-value="Documentary">Documentary</button>
+                <button type="button" class="pill-opt" data-value="Work with AI">Work with AI</button>
+                <button type="button" class="pill-opt" data-value="Ongoing Retainer">Ongoing Retainer</button>
+              </div>
+            </div>
+
+            <div class="brief-group">
+              <span class="brief-label">Timeline pace</span>
+              <div class="pill-group" data-brief-field="pace">
+                <button type="button" class="pill-opt is-active" data-value="ASAP">ASAP</button>
+                <button type="button" class="pill-opt" data-value="This Month">This Month</button>
+                <button type="button" class="pill-opt" data-value="Flexible">Flexible</button>
+              </div>
+            </div>
+
+            <div class="brief-preview">
+              <span class="brief-label">Your ready-to-send note</span>
+              <textarea id="brief-output" rows="4" readonly aria-label="Generated project brief message"></textarea>
+            </div>
+
+            <div class="brief-actions">
+              <button type="button" class="btn btn-primary" id="copy-brief-btn">Copy Brief</button>
+              <a href="mailto:jojohhjanybhebo.70@gmail.com" class="btn btn-secondary" id="email-brief-btn">Open Email</a>
+            </div>
+            <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year-now">2026</span> Jounathan Hany Aziz (<span dir="rtl">جوناثن هاني</span>) — Premiere Pro · DaVinci Resolve · Google Flow</span>
+      <span class="mono-sm">Edit titles &amp; links anytime in <code>projects.js</code></span>
+    </div>
+  </footer>
+
+  <!-- ================= FLOATING NLE TIMELINE NAV ================= -->
+  <nav class="nle-dock" aria-label="Interactive timeline section navigator">
+    <div class="nle-track-bar">
+      <div class="nle-playhead" id="nle-playhead" style="left: 0%;" aria-hidden="true"></div>
+      <a href="#hero" class="nle-clip clip-intro" data-nav="hero">
+        <span>INTRO</span>
+      </a>
+      <a href="#about" class="nle-clip clip-story" data-nav="about">
+        <span>STORY</span>
+      </a>
+      <a href="#advertisement" class="nle-clip clip-ad" data-nav="advertisement">
+        <span>V1 ADS</span>
+      </a>
+      <a href="#documentary" class="nle-clip clip-doc" data-nav="documentary">
+        <span>V2 DOC</span>
+      </a>
+      <a href="#ai-work" class="nle-clip clip-ai" data-nav="ai-work">
+        <span>V3 AI</span>
+      </a>
+      <a href="#contact" class="nle-clip clip-contact" data-nav="contact">
+        <span>WRAP</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- ================= SCREENING ROOM MODAL ================= -->
+  <div class="modal-backdrop" id="video-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel">
+      <div class="modal-top">
+        <div>
+          <span class="mono-badge" id="modal-category">ADVERTISEMENT</span>
+          <h3 id="modal-title">Project Title</h3>
+        </div>
+        <div class="modal-top-actions">
+          <a href="#" class="btn btn-secondary btn-sm" id="modal-open-link" target="_blank" rel="noopener noreferrer" hidden>
+            Open Original Link ↗
+          </a>
+          <button type="button" class="icon-btn modal-close" id="modal-close-btn" aria-label="Close screening room">
+            ✕ Close
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-player" id="modal-player"></div>
+
+      <div class="modal-body">
+        <div class="modal-meta-row">
+          <div><span class="meta-label">Client / Context</span><strong id="modal-client">—</strong></div>
+          <div><span class="meta-label">Format</span><strong id="modal-duration" class="mono-sm">—</strong></div>
+          <div><span class="meta-label">Role</span><strong id="modal-role">—</strong></div>
+        </div>
+        <p id="modal-summary" class="modal-summary"></p>
+        <div class="modal-note">
+          <strong>Inside the Edit:</strong>
+          <span id="modal-story-note"></span>
+        </div>
+        <div class="modal-tools" id="modal-tools"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./projects.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
